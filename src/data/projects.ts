@@ -1,0 +1,60 @@
+import type { Project } from '../types'
+import { GITHUB } from './site'
+
+export const projects: Project[] = [
+  {
+    name: 'Car Rental Platform',
+    repository: GITHUB + '/Car-Rental',
+    description: 'A full-stack web app for exploring rental cars, reviewing details, and managing rental bookings.',
+    stack: ['React', 'Node.js', 'Express', 'MongoDB', 'ImageKit'],
+    categories: ['Full Stack', 'Backend'],
+    features: ['Browse available cars and details', 'Account and booking flows', 'Owner area for adding cars and managing bookings', 'Image upload and optimisation with ImageKit'],
+    accent: 'cyan',
+    visual: 'rental',
+    note: 'Public repository — no live deployment is listed on GitHub.',
+  },
+  {
+    name: 'Product Inventory',
+    repository: GITHUB + '/poduct-inventory',
+    description: 'A product inventory project pairing a React interface with a Python data layer for product records.',
+    stack: ['React', 'Python', 'FastAPI', 'SQLAlchemy', 'SQLite'],
+    categories: ['Full Stack', 'Backend'],
+    features: ['Track product name, description, price, and quantity', 'Store records in a local SQLite database', 'React UI with a local backend proxy', 'SQLAlchemy product model and Pydantic schemas'],
+    accent: 'violet',
+    visual: 'inventory',
+    note: 'Public repository — designed to run locally; no deployment is listed.',
+  },
+  {
+    name: 'E-Commerce',
+    repository: GITHUB + '/E-commerce',
+    description: 'A React + Vite storefront for browsing electronics, furniture, apparel, and household product categories.',
+    stack: ['React', 'React Router', 'Bootstrap', 'Vite'],
+    categories: ['Frontend'],
+    features: ['Product categories across mobile, watches, computers, TV, furniture, apparel, books, and more', 'Search by company, brand, model, or title', 'Add and remove products from a cart', 'Login / signup screen and client-side product-detail routes'],
+    accent: 'blue',
+    visual: 'commerce',
+    note: 'Public repository — no live deployment is listed on GitHub.',
+  },
+  {
+    name: 'Blogging App',
+    repository: GITHUB + '/bloging',
+    description: 'A blog-oriented application scaffolded with Next.js, with dedicated app, components, and assets directories.',
+    stack: ['Next.js', 'React', 'Mongoose', 'Tailwind CSS'],
+    categories: ['Frontend'],
+    features: ['Browse cards filtered by All, Technology, Startup, and Lifestyle', 'Dedicated dynamic route for each blog detail view', 'Reusable header, footer, list, and item components', 'Mongoose and Axios listed in project dependencies'],
+    accent: 'magenta',
+    visual: 'blog',
+    note: 'The public README is the standard Next.js starter text; listed highlights are verified from the page and blog-list source files.',
+  },
+  {
+    name: 'Personal Portfolio',
+    repository: GITHUB + '/PORTFOLIO',
+    description: 'A deployed TypeScript personal portfolio representing an earlier iteration of Shaik’s web presence.',
+    stack: ['TypeScript'],
+    categories: ['Frontend'],
+    features: ['Deployed with Vercel', 'Personal portfolio interface', 'Public source repository'],
+    accent: 'mint',
+    visual: 'portfolio',
+    
+  },
+]
